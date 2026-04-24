@@ -1,0 +1,29 @@
+selector {
+    property: value;
+}
+
+body {
+    margin: 0;
+}
+
+h1 {
+    color: teal;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    padding-top: 5px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.navbar {
+    background-color: teal;
+    padding: 5px;
+    margin-top: 0%;
+}
